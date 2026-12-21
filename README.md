@@ -21,10 +21,10 @@ Consume la API REST del repositorio [`wfhgdev/volumelab-backend`](https://github
 
 | Resultado | Total | ✅ Passed | ❌ Failed | 💥 Errores | ⏭️ Skipped | ⏱️ Duración |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **✅ Correcto** | 106 | 106 | 0 | 0 | 0 | 3.1 s |
+| **✅ Correcto** | 106 | 106 | 0 | 0 | 0 | 1.8 s |
 
-- **Rama:** `main` · **Commit:** [`15aded3`](https://github.com/wfhgdev/volumelab-frontend/commit/15aded359f0c5d71b426dbb478549d6702a4f3c4) · **Ejecución:** [#49402873385](https://github.com/wfhgdev/volumelab-frontend/actions/runs/49402873385)
-- **Última actualización:** 14/12/2026 22:58 CET
+- **Rama:** `main` · **Commit:** [`3e02bf5`](https://github.com/wfhgdev/volumelab-frontend/commit/3e02bf53f365c6a928989402c018e54ad5503912) · **Ejecución:** [#50769367449](https://github.com/wfhgdev/volumelab-frontend/actions/runs/50769367449)
+- **Última actualización:** 21/12/2026 10:25 CET
 
 <details>
 <summary><strong>Resultados por módulo de test (26)</strong></summary>
@@ -35,20 +35,20 @@ Consume la API REST del repositorio [`wfhgdev/volumelab-backend`](https://github
 | `activeSessionOrder` | 3 | 0 | 0 | 0 | 0.0 s |
 | `activeSessionValidation` | 4 | 0 | 0 | 0 | 0.0 s |
 | `authErrors` | 4 | 0 | 0 | 0 | 0.0 s |
-| `catalogRequests` | 2 | 0 | 0 | 0 | 0.5 s |
+| `catalogRequests` | 2 | 0 | 0 | 0 | 0.2 s |
 | `catalogSearch` | 3 | 0 | 0 | 0 | 0.0 s |
 | `createExerciseValidation` | 5 | 0 | 0 | 0 | 0.0 s |
 | `exerciseDetail` | 4 | 0 | 0 | 0 | 0.0 s |
-| `exerciseDetailRequests` | 1 | 0 | 0 | 0 | 0.4 s |
+| `exerciseDetailRequests` | 1 | 0 | 0 | 0 | 0.2 s |
 | `homeData` | 6 | 0 | 0 | 0 | 0.0 s |
-| `mesocycleDashboard` | 3 | 0 | 0 | 0 | 0.6 s |
+| `mesocycleDashboard` | 3 | 0 | 0 | 0 | 0.4 s |
 | `mesocycleRequests` | 5 | 0 | 0 | 0 | 0.3 s |
 | `mesocycles` | 7 | 0 | 0 | 0 | 0.0 s |
 | `navigation` | 3 | 0 | 0 | 0 | 0.0 s |
 | `pagination` | 3 | 0 | 0 | 0 | 0.0 s |
-| `progressRequests` | 3 | 0 | 0 | 0 | 0.3 s |
+| `progressRequests` | 3 | 0 | 0 | 0 | 0.2 s |
 | `saveSessionSets` | 4 | 0 | 0 | 0 | 0.0 s |
-| `sessionDetails` | 4 | 0 | 0 | 0 | 0.7 s |
+| `sessionDetails` | 4 | 0 | 0 | 0 | 0.4 s |
 | `sessionExport` | 3 | 0 | 0 | 0 | 0.0 s |
 | `sessionList` | 4 | 0 | 0 | 0 | 0.0 s |
 | `sessionMetadata` | 6 | 0 | 0 | 0 | 0.0 s |
@@ -56,7 +56,7 @@ Consume la API REST del repositorio [`wfhgdev/volumelab-backend`](https://github
 | `trainingWeeks` | 6 | 0 | 0 | 0 | 0.0 s |
 | `weeklyOneRm` | 3 | 0 | 0 | 0 | 0.0 s |
 | `weeklySets` | 4 | 0 | 0 | 0 | 0.0 s |
-| `workoutImages` | 7 | 0 | 0 | 0 | 0.1 s |
+| `workoutImages` | 7 | 0 | 0 | 0 | 0.0 s |
 
 </details>
 <!-- TEST-RESULTS:END -->
@@ -72,18 +72,18 @@ Consume la API REST del repositorio [`wfhgdev/volumelab-backend`](https://github
 
 | Página | Accesibilidad | Rendimiento | Buenas prácticas | SEO |
 | --- | ---: | ---: | ---: | ---: |
-| `/login` | **100** | 98 | 100 | 100 |
-| `/register` | **100** | 97 | 100 | 100 |
+| `/login` | **100** | 91 | 100 | 100 |
+| `/register` | **100** | 96 | 100 | 100 |
 
 | Página | Auditorías de accesibilidad superadas | Revisión manual pendiente | LCP | TBT | CLS |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| `/login` | 14 de 14 | 10 | 2.1 s | 90 ms | 0 |
-| `/register` | 21 de 21 | 10 | 2.4 s | 0 ms | 0 |
+| `/login` | 14 de 14 | 10 | 2.4 s | 280 ms | 0 |
+| `/register` | 21 de 21 | 10 | 2.7 s | 20 ms | 0 |
 
 <sub>LCP: tiempo hasta mostrar el contenido principal · TBT: tiempo que la página no responde · CLS: saltos visuales. Simulación de móvil con Lighthouse 12.6.1, 1 ejecución por página.</sub>
 
-- **Rama:** `main` · **Commit:** [`15aded3`](https://github.com/wfhgdev/volumelab-frontend/commit/15aded359f0c5d71b426dbb478549d6702a4f3c4) · **Ejecución:** [ver](https://github.com/wfhgdev/volumelab-frontend/actions/runs/49402873385)
-- **Última actualización:** 14/12/2026 22:58 CET
+- **Rama:** `main` · **Commit:** [`3e02bf5`](https://github.com/wfhgdev/volumelab-frontend/commit/3e02bf53f365c6a928989402c018e54ad5503912) · **Ejecución:** [ver](https://github.com/wfhgdev/volumelab-frontend/actions/runs/50769367449)
+- **Última actualización:** 21/12/2026 10:25 CET
 <!-- LIGHTHOUSE:END -->
 
 ## Estado de seguridad (CodeQL)
@@ -104,8 +104,8 @@ Consume la API REST del repositorio [`wfhgdev/volumelab-backend`](https://github
 | JavaScript / TypeScript | — | 87 | 2.27.7 |
 
 - **Alertas en GitHub:** [ver en Security](https://github.com/wfhgdev/volumelab-frontend/security/code-scanning)
-- **Rama:** `main` · **Commit:** [`15aded3`](https://github.com/wfhgdev/volumelab-frontend/commit/15aded359f0c5d71b426dbb478549d6702a4f3c4) · **Ejecución:** [ver](https://github.com/wfhgdev/volumelab-frontend/actions/runs/49402873385)
-- **Última actualización:** 14/12/2026 22:58 CET
+- **Rama:** `main` · **Commit:** [`3e02bf5`](https://github.com/wfhgdev/volumelab-frontend/commit/3e02bf53f365c6a928989402c018e54ad5503912) · **Ejecución:** [ver](https://github.com/wfhgdev/volumelab-frontend/actions/runs/50769367449)
+- **Última actualización:** 21/12/2026 10:25 CET
 <!-- CODEQL:END -->
 
 ---
